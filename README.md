@@ -25,7 +25,7 @@ Dans une entreprise, un employé ne devrait pas avoir un compte différent sur c
 - **RADIUS** : l'autorisation d'accès au réseau, pour une borne Wi-Fi ou un commutateur.
 
 ```mermaid
-flowchart LR
+flowchart TD
     U["Utilisateur"] -->|"demande d'accès"| R["FreeRADIUS"]
     U -->|"demande de ticket"| K["Kerberos<br/>SMARTTECH.SN"]
     R --> L["OpenLDAP<br/>dc=smarttech,dc=sn"]
